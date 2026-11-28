@@ -93,7 +93,7 @@ const sources = (extra = []) => {
   ['Indicators: World Bank World Development Indicators (CC BY 4.0) and WHO Global Health Observatory (CC BY-NC-SA 3.0 IGO).', 'Causes of death and healthy years lost: WHO Global Health Estimates 2023 (deaths and DALYs, both sexes, all ages).', ...extra,
     'Targets: UN Sustainable Development Goals and WHO global NCD, workforce and air-quality targets, as labelled.',
     'Rule-based screening and straight-line projections are a starting point for discussion, not advice. Check primary sources before citing.'].forEach((t) => ul.append(el('li', '', t)));
-  s.append(ul); const f = el('p', 'r-foot'); f.innerHTML = 'MENA Health Data — free, open health intelligence for 14 MENA countries · <a href="https://mohammadnawaiseh.github.io/mena-health-data/">mohammadnawaiseh.github.io/mena-health-data</a>'; s.append(f); return s;
+  s.append(ul); const f = el('p', 'r-foot'); f.innerHTML = 'MENA Health Data — free, open health intelligence for 14 MENA countries · <a href="https://menahealthdata.github.io/">menahealthdata.github.io</a>'; s.append(f); return s;
 };
 const later = []; // charts are drawn after the article is in the page, so they know their width
 const addChart = (parent, fn, cls) => { const b = chartBox(cls); parent.append(b); later.push(() => fn(b)); return b; };
